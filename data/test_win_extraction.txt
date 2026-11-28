@@ -1,0 +1,46 @@
+# Deterministic Winning Run from Default initial-state.txt (Energy=100, Time=50)
+# Exercises Master Key, Locked Door, Clue 4/2/7, Fuse, Lift Pass, Lift 1 & 2,
+# Emergency Toolkit, Observation Token, Cabinet 427, Medical Kit, Passenger Rescue,
+# Savegame checkpoint, and Train Boarding Victory (Score: 320/520).
+MOVE F1-R2
+COLLECT MASTER_KEY
+MOVE F1-R1
+MOVE F2-R1
+MOVE F3-R1
+USE MASTER_KEY
+MOVE F3-R2
+INSPECT
+COLLECT FUSE
+MOVE F3-R3
+MOVE F3-R4
+USE FUSE
+COLLECT LIFT_PASS
+SAVE
+MOVE F3-R3
+MOVE F3-R2
+MOVE F3-R1
+MOVE F2-R1
+MOVE F2-R2
+MOVE F1-R3
+MOVE F2-R3
+COLLECT TOOLKIT
+MOVE F2-R4
+MOVE F4-R4
+MOVE F4-R3
+INSPECT
+MOVE F4-R4
+MOVE F5-R4
+COLLECT OBS_TOKEN
+MOVE F5-R3
+MOVE F5-R2
+MOVE F5-R1
+INSPECT
+USE CABINET 427
+MOVE F4-R1
+MOVE F4-R2
+COLLECT MEDKIT
+MOVE F4-R1
+USE MEDKIT
+MOVE F5-R1
+MOVE F5-R2
+USE TRAIN_KEY

@@ -1,0 +1,10 @@
+# Tests Save & Resume State Serialization
+MOVE F1-R2
+COLLECT MASTER_KEY
+SAVE
+MOVE F1-R1
+MOVE F2-R1
+STATUS
+LOAD
+STATUS
+QUIT

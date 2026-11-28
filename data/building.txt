@@ -1,0 +1,41 @@
+[MAP]
+         +---------------+---------------+---------------+---------------+
+         | F5-R1         D F5-R2         D F5-R3         W F5-R4         | [L2]
+         | Ent: 7 ^      | Ent: -        | Ent: @        | Ent: &        |  ||
+  [S3]   +---------------+---------------+---------------+---------------+  ||
+         | F4-R1         W F4-R2         # F4-R3         D F4-R4         | [L2]
+         | Ent: !        | Ent: % $      | Ent: 2        | Ent: -        |  ||
+         +---------------+---------------+---------------+---------------+  ::
+         | F3-R1         L F3-R2         W F3-R3         D F3-R4         |  ::
+         | Ent: -        | Ent: 4 *      | Ent: ~        | Ent: ; (      |  ::
+  [S2]   +---------------+---------------+---------------+---------------+  ||
+         | F2-R1         D F2-R2         1 F2-R3         D F2-R4         | [L2]
+         | Ent: -        | Ent: -        | Ent: \        | Ent: -        |
+  [S1]   +---------------+---------------+---------------+---------------+
+         | F1-R1         W F1-R2         1 F1-R3         D F1-R4         |
+         | Ent: -        | Ent: <        | Ent: -        | Ent: ) )      |
+         +---------------+---------------+---------------+---------------+
+[END_MAP]
+
+[ROOM_NAMES]
+F1-R1=Entrance Lobby
+F1-R2=Reception
+F1-R3=Waiting Area
+F1-R4=Utility Room
+F2-R1=Lounge
+F2-R2=Archive
+F2-R3=Lab
+F2-R4=Meeting Room
+F3-R1=Stairwell Annex
+F3-R2=Security Vestibule
+F3-R3=Animal Room
+F3-R4=Control Room
+F4-R1=First Aid Station
+F4-R2=Medical Room
+F4-R3=Maintenance Corridor
+F4-R4=Office
+F5-R1=Security Room
+F5-R2=Train Boarding Platform
+F5-R3=Storage Room
+F5-R4=Observation Deck
+[END_ROOM_NAMES]

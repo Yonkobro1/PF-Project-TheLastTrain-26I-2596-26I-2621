@@ -1,0 +1,25 @@
+# Tests invalid movements, locked doors, missing prerequisites, and bad inputs
+# Invalid actions consume 0 Energy and 0 Time.
+MOVE F9-R9
+MOVE F1-R3
+MOVE F1-R1
+COLLECT NONEXISTENT
+USE CABINET 999
+UNKNOWN_CMD
+STATUS
+MOVE F2-R1
+MOVE F3-R1
+STATUS
+MOVE F3-R2
+USE MASTER_KEY
+STATUS
+MOVE F2-R1
+MOVE F2-R2
+MOVE F1-R3
+MOVE F2-R3
+MOVE F2-R4
+STATUS
+MOVE F4-R4
+MOVE F5-R4
+STATUS
+QUIT
